@@ -1,0 +1,74 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Test, type-checker, and coverage output
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Local environment files and logs
+.env
+.env.*
+*.log
+
+# Editor and operating-system metadata
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Generated exports
+output/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.m4v
+*.wmv
+*.flv
+# Common local video formats (case variants included for cross-platform clones)
+*.MP4
+*.MOV
+*.AVI
+*.MKV
+*.WEBM
+*.M4V
+*.WMV
+*.FLV
+*.mpeg
+*.mpg
+*.3gp
+*.3g2
+*.mts
+*.m2ts
+*.mxf
+*.vob
+*.ogv
+*.MPG
+*.MPEG
+*.3GP
+*.3G2
+*.MTS
+*.M2TS
+*.MXF
+*.VOB
+*.OGV
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.orig
+*~

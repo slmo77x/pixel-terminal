@@ -1,0 +1,59 @@
+{
+  "version": "1.0",
+  "processing": {
+    "enable_clahe": true,
+    "clahe_clip_limit": 2.0,
+    "clahe_grid_size": 8,
+    "enable_adaptive_brightness": true,
+    "target_mean_luma": 118.0,
+    "min_gamma": 0.65,
+    "max_gamma": 1.55,
+    "contrast": 1.12,
+    "brightness": 0.0,
+    "saturation": 1.12,
+    "sharpen_strength": 0.45,
+    "denoise_strength": 0.0,
+    "edge_boost": 0.18
+  },
+  "renderer": {
+    "width": null,
+    "height": null,
+    "min_width": 40,
+    "max_width": 320,
+    "min_height": 16,
+    "max_height": 120,
+    "resolution_step": 12,
+    "char_aspect_ratio": 0.48,
+    "palette": "standard",
+    "custom_palette": null,
+    "invert_luminance": false,
+    "edge_aware_glyphs": false,
+    "edge_threshold": 0.42,
+    "color_mode": "truecolor",
+    "color_quantization": 8,
+    "dark_luma_floor": 14,
+    "show_fps": true,
+    "show_hud": true,
+    "background_rgb": [10, 12, 16]
+  },
+  "playback": {
+    "target_fps": null,
+    "seek_step_seconds": 5.0,
+    "loop": false,
+    "drop_late_frames": true,
+    "max_frame_skip": 3
+  },
+  "export": {
+    "output_path": "output/pixel_terminal_export.mp4",
+    "cols": 140,
+    "rows": null,
+    "font_size": 14,
+    "font_path": null,
+    "include_hud": true,
+    "include_audio": true,
+    "crf": 18,
+    "preset": "medium",
+    "max_duration_seconds": null,
+    "target_fps": null
+  }
+}
